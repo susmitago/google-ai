@@ -235,6 +235,8 @@ The Windows CLI supports setup and diagnostics. Direct Pro checkout commands are
 
 ## Troubleshooting and results
 
+For help interpreting a result, see [troubleshooting and community support](docs/TROUBLESHOOTING.md). Before posting screenshots, redact account identifiers, billing details and tokens.
+
 | Problem or result | What to check |
 | --- | --- |
 | **MuMu / ADB not detected** | Install/start MuMu separately, enable root/ADB, verify the correct connected Android instance and authorization. |
